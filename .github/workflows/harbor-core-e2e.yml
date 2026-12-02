@@ -1,0 +1,10 @@
+name: harbor-core VEX e2e
+on:
+  push:
+    branches: [test/vex-harbor-core]
+permissions:
+  contents: read
+  packages: write
+jobs:
+  e2e:
+    uses: myTestOrg0/actions/.github/workflows/k8s-harbor-core-e2e.yml@test/vex-harbor-core
